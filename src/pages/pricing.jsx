@@ -2,8 +2,8 @@ import React from 'react'
 
 const Pricing = () => {
   return (
-    <div>
-      
+    <div className='bg-[#074707] fixed'>
+      price
     </div>
   )
 }
