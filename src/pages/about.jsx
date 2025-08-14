@@ -29,12 +29,12 @@ const About = () => {
 
     </div>
     <div className='my-12 mx-13 flex-col gap-6 flex items-center justify-center bg-white' >
-  <h1 className='-translate-y-4 text-7xl text-center font-normal text-black p-10' style={{lineHeight:'66px', letterSpacing:'2px'}}>
+  <h1 className='-translate-y-4 md:text-4xl sm:text-4xl text-7xl text-center font-normal text-black p-10' style={{lineHeight:'66px', letterSpacing:'2px'}}>
     Our commitment to green energy is paving the way for a cleaner, healthier planet.
   </h1>
   <Button content='Get in touch' className={'bg-[#022C22] p-4 text-[20px] text-white hover:bg-[#BEF264] hover:text-[#022C22]'}></Button>
 </div>
-<div className='flex items-center justify-between'>
+<div className='flex md:grid md:grid-cols-2 sm:grid sm:grid-cols-2 md:gap-4 sm:gap-4 items-center justify-between'>
     <img src={a1} alt=""  />
 
   <img src={a2} alt="" />

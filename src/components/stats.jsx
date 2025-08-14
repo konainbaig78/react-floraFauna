@@ -10,7 +10,7 @@ const Stats = () => {
   ];
 
   return (
-    <div id='stats' className="flex  justify-center gap-20 py-15 my-5 bg-white text-black">
+    <div id='stats' className="flex  md:grid-cols-2 sm:grid-cols-2 md:grid sm:grid justify-center gap-20 py-15 my-5 bg-white text-black">
       {data.map((stat, index) => (
         <div key={index} className="text-center">
           <h2 className="text-6xl font-normal ">

@@ -3,9 +3,10 @@ import Home from './pages/home'
 import About from './pages/about'
 import Pricing from './pages/pricing'
 import Contact from './pages/contact'
-import Blog from './pages/blog'
+import FAQs from './pages/faqs'
 import Navbar from './components/navbar'
 import Stats from './components/stats'
+import Testimonal from './pages/testimonal'
 
 
 
@@ -20,7 +21,8 @@ const App = () => {
       <About/>
       <Pricing/>
       <Contact/>
-      <Blog/>
+      <FAQs/>
+      <Testimonal/>
     </div>
   )
 }
