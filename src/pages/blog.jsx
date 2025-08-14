@@ -2,7 +2,7 @@ import React from 'react'
 
 const Blog = () => {
   return (
-    <div className='bg-[#074707]'>
+    <div id='blog' className='bg-[#074707]'>
       blog
     </div>
   )

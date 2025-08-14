@@ -1,11 +1,15 @@
 import { div } from 'motion/react-client'
 import React from 'react'
 import Card from '../components/card'
+import Button from '../components/button'
+import a1 from '../images/a1.png'
+import a2 from '../images/a2.png'
+import a3 from '../images/a3.png'
 
 
 const About = () => {
   return (
-   <div className='relative bg-white p-4 mt-7'>
+   <div id="about" className='relative bg-white p-4 mt-7'>
     <div className='bg-[#BEF264] pt-16 pb-24 px-5 text-black rounded-3xl'>
 <div className='mx-7'>
   <ul className='border-b-[1px] border-b-[#05382c9f] mt-5 list-disc'>
@@ -22,8 +26,24 @@ const About = () => {
     </Card>
   </div>
 </div>
+
     </div>
-   </div>
+    <div className='my-12 mx-13 flex-col gap-6 flex items-center justify-center bg-white' >
+  <h1 className='-translate-y-4 text-7xl text-center font-normal text-black p-10' style={{lineHeight:'66px', letterSpacing:'2px'}}>
+    Our commitment to green energy is paving the way for a cleaner, healthier planet.
+  </h1>
+  <Button content='Get in touch' className={'bg-[#022C22] p-4 text-[20px] text-white hover:bg-[#BEF264] hover:text-[#022C22]'}></Button>
+</div>
+<div className='flex items-center justify-between'>
+    <img src={a1} alt=""  />
+
+  <img src={a2} alt="" />
+  <img src={a3} alt="" />
+  <img src={a1} alt=""  />
+
+</div>
+</div>
+
   )
 }
 
